@@ -12,6 +12,7 @@ import { jsonLd, movieLd, pageMetadata, websiteLd } from "@/lib/seo";
 import { SITE_EN, SITE_NAME, SITE_SUB, SITE_TAGLINE, archiveNetworkUrl, otherArchives } from "@/lib/site";
 import { FEATURED, HOME_HEADLINE } from "@/lib/siteConfig";
 import { CoupangCard } from "@/components/CoupangCard";
+import { TrafficLightPromo } from "@/components/TrafficLightPromo";
 
 export const metadata: Metadata = pageMetadata({
   title: SITE_NAME,
@@ -184,6 +185,9 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+      <div className="mx-auto max-w-6xl px-4 pb-4">
+        <TrafficLightPromo variant="card" />
+      </div>
     </div>
   );
 }
