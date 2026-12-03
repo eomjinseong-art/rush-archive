@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CoupangBanner } from "@/components/CoupangBanner";
 import { NetworkStrip } from "@/components/NetworkStrip";
+import { TrafficLightPromo } from "@/components/TrafficLightPromo";
 import { AUTOPIX_LABEL, FAN_SITE_DISCLAIMER, autopixUrl } from "@/lib/site";
 
 export function Footer() {
@@ -32,6 +33,7 @@ export function Footer() {
             출처
           </Link>
         </p>
+        <TrafficLightPromo />
       </div>
     </footer>
   );
